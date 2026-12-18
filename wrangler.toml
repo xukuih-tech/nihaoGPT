@@ -1,0 +1,7 @@
+name = "nihaogpt"
+main = "index.js"
+compatibility_date = "2026-12-19"
+workers_dev = true
+
+# D1 binding is added in the Cloudflare dashboard:
+# Variable name: NODES_DB
