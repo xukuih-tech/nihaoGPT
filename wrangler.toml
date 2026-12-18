@@ -1,6 +1,6 @@
 name = "nihaogpt"
 main = "index.js"
-compatibility_date = "2026-12-19"
+compatibility_date = "2026-12-18"
 workers_dev = true
 
 # D1 binding is added in the Cloudflare dashboard:
